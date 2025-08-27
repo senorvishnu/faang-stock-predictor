@@ -1,6 +1,7 @@
 # FAANG Stock Price Predictor 📈
 
 A machine learning application to predict FAANG (Facebook, Apple, Amazon, Netflix, Google) stock closing prices using advanced regression models, Streamlit web interface, and MLflow experiment tracking.
+PFA the document for Detailed Explanation - https://docs.google.com/document/d/1HX6mBMNyk5YQXaoZ58_-9JWMaR_b2q4r3ZC4yn_5J5U/edit?usp=sharing
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-red.svg)
